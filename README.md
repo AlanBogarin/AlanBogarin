@@ -1,6 +1,6 @@
 # 🧩 Who I Am
 I’m Alan Bogarin 🇵🇾.
-I'm a fullstack developer, high school student.
+I'm a fullstack developer.
 I’m interested in the development of new, more secure OS and Rewrite AI in Rust.
 I’m currently learning Blender and Luau.
 
